@@ -1,2 +1,2 @@
-# dio-desafio
+# desafio-dio
 Meu primeiro desafio
